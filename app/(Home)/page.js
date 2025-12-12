@@ -35,8 +35,8 @@ const page = () => {
                         <IoIosRocket />
                     </Link>
 
-                    <a href="https://github.com/devXprite/resumave" className="btn w-full md:w-auto">
-                        <span>View Source</span>
+                    // <a href="https://github.com/devXprite/resumave" className="btn w-full md:w-auto">
+                    //     <span>View Source</span>
                         <FaGithub />
                     </a>
                 </div>
